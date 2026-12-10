@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore technology contests from Tech New Softwares. Innovate, compete, and get recognized.">
+    <title>Contests | Tech New Softwares</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contests.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo"><img src="assets/logo-transparent.png" alt="Tech New Softwares"></a>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="solution.html" class="nav-link">Solutions</a>
+            <a href="projects.html" class="nav-link">Our Projects</a>
+            <a href="webinars.html" class="nav-link">Webinars</a>
+            <a href="contests.html" class="nav-link active">Contests</a>
+            <a href="internships.html" class="nav-link">Internships</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <a href="contact.html" class="nav-cta">Let's Build Together</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+</header>
+
+<main class="contests-page">
+    <section class="contest-hero">
+        <div class="contest-hero-content">
+            <span class="contest-eyebrow"><span class="eyebrow-dot"></span> THINK. BUILD. MAKE AN IMPACT.</span>
+            <h1>TNS Tech <span>Contests</span></h1>
+            <p>Innovate. Compete. Get Recognized.</p>
+            <a class="contest-primary-btn" href="#active-contests">Explore Contests <i class="fa-solid fa-arrow-down"></i></a>
+            <div class="hero-proof"><span><i class="fa-solid fa-lightbulb"></i> Bring your ideas</span><span><i class="fa-solid fa-trophy"></i> Earn recognition</span><span><i class="fa-solid fa-people-group"></i> Build together</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+            <div class="hero-trophy"><i class="fa-solid fa-trophy"></i></div>
+            <span class="art-chip chip-one"><i class="fa-solid fa-code"></i> CREATE</span>
+            <span class="art-chip chip-two"><i class="fa-solid fa-bolt"></i> INNOVATE</span>
+            <span class="art-chip chip-three"><i class="fa-solid fa-star"></i> SHINE</span>
+        </div>
+    </section>
+
+    <section class="contest-section" id="active-contests">
+        <div class="section-heading contest-heading">
+            <span class="section-label">YOUR NEXT BIG IDEA STARTS HERE</span>
+            <h2>Find your next <span class="gradient-text">challenge</span></h2>
+            <p>Explore opportunities to solve real problems, test your skills, and connect with fellow creators.</p>
+        </div>
+        <div class="contest-toolbar">
+            <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="contest-search" type="search" placeholder="Search contests..." aria-label="Search contests"></label>
+            <label class="filter-box"><span class="sr-only">Filter by category</span><select id="category-filter"><option value="">All categories</option></select></label>
+            <label class="filter-box"><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option>Upcoming</option><option>Registration Open</option><option>Registration Closed</option><option>Completed</option></select></label>
+        </div>
+        <div class="contest-loading" id="contest-loading"><span class="loading-spinner"></span> Loading contests...</div>
+        <div class="contest-grid" id="contest-grid" aria-live="polite"></div>
+        <div class="empty-state" id="contest-empty" hidden><span class="empty-icon"><i class="fa-solid fa-magnifying-glass"></i></span><h3>No contests found</h3><p>Try changing your search or filters to see available contests.</p></div>
+    </section>
+
+    <section class="contest-section detail-overview" id="contest-information">
+        <div class="section-heading contest-heading">
+            <span class="section-label">BUILT FOR BOLD THINKERS</span>
+            <h2>More than a <span class="gradient-text">competition</span></h2>
+            <p>Every TNS contest is a chance to take an idea from a problem statement to a working solution.</p>
+        </div>
+        <div class="overview-grid">
+            <article class="overview-card"><span class="overview-icon"><i class="fa-solid fa-compass"></i></span><h3>Clear objectives</h3><p>Understand the challenge, define your approach, and create a useful solution for a real-world need.</p></article>
+            <article class="overview-card"><span class="overview-icon"><i class="fa-solid fa-users"></i></span><h3>Who can participate?</h3><p>Eligibility, team size, and participation mode are listed on each contest card. Check the rules before applying.</p></article>
+            <article class="overview-card"><span class="overview-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span><h3>Build your way</h3><p>Use the technologies listed for each challenge. Your solution should be your own and follow the published rules.</p></article>
+        </div>
+    </section>
+
+    <section class="contest-section timeline-section">
+        <div class="section-heading contest-heading">
+            <span class="section-label">FROM SIGN-UP TO SPOTLIGHT</span>
+            <h2>The contest <span class="gradient-text">journey</span></h2>
+            <p>Stay on track through every stage of your challenge.</p>
+        </div>
+        <ol class="timeline-list">
+            <li><span class="timeline-number">01</span><div><h3>Registration</h3><p>Register using the official form before the deadline.</p></div></li>
+            <li><span class="timeline-number">02</span><div><h3>Submission</h3><p>Build your entry and submit your project through the provided link.</p></div></li>
+            <li><span class="timeline-number">03</span><div><h3>Shortlisting</h3><p>Entries are reviewed against the published evaluation criteria.</p></div></li>
+            <li><span class="timeline-number">04</span><div><h3>Presentation</h3><p>Shortlisted participants present their solution to the review panel.</p></div></li>
+            <li><span class="timeline-number">05</span><div><h3>Evaluation</h3><p>Judges assess innovation, implementation, impact, and communication.</p></div></li>
+            <li><span class="timeline-number">06</span><div><h3>Results</h3><p>Winners and project highlights are announced on the contest page.</p></div></li>
+        </ol>
+    </section>
+
+    <section class="presentation-band">
+        <div class="presentation-icon"><i class="fa-brands fa-google"></i></div>
+        <div class="presentation-copy"><span class="section-label">SHORTLISTED PARTICIPANTS</span><h2>Present your project live</h2><p>Shortlisted candidates will be invited to present their projects through Google Meet. Presentation schedules and duration are shown in each contest's details.</p></div>
+        <div class="presentation-note"><i class="fa-solid fa-lock"></i><span>Meeting links are hidden unless the contest administrator chooses to share them.</span></div>
+    </section>
+
+    <section class="contest-section prize-section">
+        <div class="section-heading contest-heading">
+            <span class="section-label">CELEBRATING GREAT IDEAS</span>
+            <h2>Recognition that <span class="gradient-text">inspires</span></h2>
+            <p>Outstanding work deserves to be celebrated.</p>
+        </div>
+        <div class="prize-grid">
+            <article class="prize-card silver"><span class="prize-medal"><i class="fa-solid fa-medal"></i></span><small>RUNNER UP</small><h3>Second Prize</h3><p>Recognition and rewards for an exceptional solution.</p></article>
+            <article class="prize-card gold"><span class="prize-medal"><i class="fa-solid fa-trophy"></i></span><small>GRAND WINNER</small><h3>First Prize</h3><p>Top honors for the most impactful project.</p></article>
+            <article class="prize-card bronze"><span class="prize-medal"><i class="fa-solid fa-medal"></i></span><small>THIRD PLACE</small><h3>Third Prize</h3><p>Awarded for a thoughtful and well-executed entry.</p></article>
+        </div>
+        <p class="certificate-note"><i class="fa-solid fa-certificate"></i> Participation certificates for eligible participants. Specific prizes and criteria are published with each contest.</p>
+    </section>
+
+    <section class="contest-section evaluation-section">
+        <div class="evaluation-intro"><span class="section-label">HOW ENTRIES ARE REVIEWED</span><h2>Ideas evaluated with <span class="gradient-text">care</span></h2><p>Each contest may publish tailored scoring details. Typical judging criteria include:</p></div>
+        <div class="criteria-list">
+            <div><span>01</span><strong>Innovation</strong><i class="fa-regular fa-lightbulb"></i></div>
+            <div><span>02</span><strong>Technical implementation</strong><i class="fa-solid fa-code"></i></div>
+            <div><span>03</span><strong>Problem solving</strong><i class="fa-solid fa-puzzle-piece"></i></div>
+            <div><span>04</span><strong>Presentation</strong><i class="fa-solid fa-display"></i></div>
+            <div><span>05</span><strong>Practical application</strong><i class="fa-solid fa-rocket"></i></div>
+        </div>
+    </section>
+
+    <section class="contest-section winners-section" id="previous-winners">
+        <div class="section-heading contest-heading">
+            <span class="section-label">THE IDEAS THAT INSPIRED US</span>
+            <h2>Previous <span class="gradient-text">winners</span></h2>
+            <p>Celebrating teams and projects that have made it across the finish line.</p>
+        </div>
+        <div class="winners-grid" id="winners-grid"></div>
+    </section>
+
+    <section class="contest-section faq-section">
+        <div class="section-heading contest-heading">
+            <span class="section-label">GOOD TO KNOW</span>
+            <h2>Frequently asked <span class="gradient-text">questions</span></h2>
+        </div>
+        <div class="faq-list">
+            <details><summary>Who can participate in a contest?</summary><p>Eligibility varies by contest. Review the eligibility criteria in the contest details before registering.</p></details>
+            <details><summary>Can I participate as a team?</summary><p>Team size depends on the specific challenge. The permitted size is shown on each contest card.</p></details>
+            <details><summary>How do I submit my project?</summary><p>Use the project submission link provided in the contest details and submit before the stated deadline.</p></details>
+            <details><summary>How will I know if I am shortlisted?</summary><p>Contest organizers will contact shortlisted participants using the details provided during registration.</p></details>
+            <details><summary>When will presentation details be shared?</summary><p>Presentation dates and durations are shown in the contest details. Google Meet links are displayed only when organizers intentionally enable them.</p></details>
+        </div>
+    </section>
+</main>
+
+<div id="footer-container"></div>
+
+<button class="admin-float" id="admin-open" type="button" aria-label="Administrator access" title="Administrator access"><i class="fa-solid fa-gear"></i></button>
+<div class="admin-mode-banner" id="admin-mode-banner" hidden><i class="fa-solid fa-user-shield"></i> Admin editing mode <button id="admin-logout" type="button">Log out</button><button id="restore-defaults" type="button">Restore sample data</button><button id="new-contest" type="button"><i class="fa-solid fa-plus"></i> New contest</button></div>
+<div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+<dialog class="contest-dialog" id="auth-dialog" aria-labelledby="auth-title">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-x" aria-label="Close">×</button></form>
+    <div class="dialog-heading"><span class="dialog-icon"><i class="fa-solid fa-shield-halved"></i></span><h2 id="auth-title">Administrator access</h2><p>Enter the contest admin password to manage page content.</p></div>
+    <p class="prototype-warning"><i class="fa-solid fa-triangle-exclamation"></i> Prototype only: this password check runs in your browser and is not secure authentication. Contest changes are saved in this browser only and do not sync to other visitors. Replace this with server-side authentication and shared storage before public deployment.</p>
+    <form id="auth-form">
+        <label class="field-label" for="admin-password">Password</label>
+        <div class="password-field"><input id="admin-password" type="password" autocomplete="current-password" required><button type="button" id="toggle-password" aria-label="Show password"><i class="fa-solid fa-eye"></i></button></div>
+        <p class="form-error" id="auth-error" role="alert"></p>
+        <div class="dialog-actions"><button class="button-secondary" type="button" data-close-dialog="auth-dialog">Cancel</button><button class="button-primary" type="submit">Login <i class="fa-solid fa-arrow-right"></i></button></div>
+    </form>
+</dialog>
+
+<dialog class="contest-dialog details-dialog" id="details-dialog" aria-labelledby="details-title">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-x" aria-label="Close">×</button></form>
+    <div id="details-content"></div>
+</dialog>
+
+<dialog class="contest-dialog editor-dialog" id="editor-dialog" aria-labelledby="editor-title">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-x" aria-label="Close">×</button></form>
+    <div class="editor-heading"><span class="section-label">CONTEST MANAGEMENT</span><h2 id="editor-title">Create contest</h2><p>Update information that participants will see on this page.</p></div>
+    <form id="contest-form" class="editor-form"></form>
+</dialog>
+
+<script src="js/main.js"></script>
+<script src="js/contests.js"></script>
+<a href="https://wa.me/919342916754" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</body>
+</html>
