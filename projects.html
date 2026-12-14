@@ -43,7 +43,7 @@
 
 <main>
 
-    <section class="page-hero">
+    <section class="page-hero projects-page-hero">
 
         <span class="section-label">OUR WORK</span>
 
@@ -59,40 +59,50 @@
     </section>
 
 
-    <section class="section">
+    <section class="section projects-grid-section">
 
         <div class="card-grid">
 
-            <div class="card project-card">
+            <button class="card project-card prakash-project-card" type="button"
+                data-project="prakash-traders" aria-haspopup="dialog" aria-controls="projectModal">
 
-                <div class="project-image">💻</div>
+                <div class="project-image">
+                    <img src="assets/project_demo/prakash_traders/1.png"
+                        alt="Prakash Traders electronics website homepage">
+                </div>
 
-                <h3>Web Applications</h3>
-
-                <p>
-                    Modern web applications designed to
-                    improve digital experiences.
-                </p>
-
-                <span class="project-tag">Web Development</span>
-
-            </div>
-
-
-            <div class="card project-card">
-
-                <div class="project-image">📊</div>
-
-                <h3>Analytics Dashboards</h3>
+                <h3>Prakash Traders</h3>
 
                 <p>
-                    Interactive dashboards and analytics
-                    applications for data-driven decisions.
+                    A complete electronics and lifestyle ecommerce website
+                    featuring products, shopping, orders, and delivery.
                 </p>
 
-                <span class="project-tag">Data Analytics</span>
+                <span class="project-tag">Ecommerce Website</span>
+                <span class="project-card-action">View Project <i class="fa-solid fa-arrow-right"></i></span>
 
-            </div>
+            </button>
+
+
+            <button class="card project-card project-card-button sashti-project-card" type="button"
+                data-project="sashti-hotel" aria-haspopup="dialog" aria-controls="projectModal">
+
+                <div class="project-image">
+                    <img src="assets/project_demo/sashti/1.png"
+                        alt="Sashti Hotel billing software interface">
+                </div>
+
+                <h3>Sashti Hotel Billing</h3>
+
+                <p>
+                    A hostel and restaurant billing system with menu
+                    categories, ordering, bill printing, and order history.
+                </p>
+
+                <span class="project-tag">Hotel Billing Software</span>
+                <span class="project-card-action">View Project <i class="fa-solid fa-arrow-right"></i></span>
+
+            </button>
 
 
             <div class="card project-card">
@@ -113,6 +123,120 @@
         </div>
 
     </section>
+
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true"
+        aria-labelledby="projectModalTitle" aria-hidden="true">
+        <div class="project-modal-backdrop" data-close-project></div>
+
+        <div class="project-modal-panel">
+            <button class="project-modal-close" type="button" data-close-project
+                aria-label="Close project details">&times;</button>
+
+            <div class="project-modal-content">
+                <div class="project-gallery">
+                    <div class="project-gallery-main">
+                        <img id="projectGalleryMain"
+                            src="assets/project_demo/prakash_traders/1.png"
+                            alt="Prakash Traders project screenshot">
+                    </div>
+
+                    <div class="project-gallery-thumbnails" id="projectGalleryThumbnails" aria-label="Project screenshots">
+                        <button class="project-thumbnail active" type="button"
+                            data-image="assets/project_demo/prakash_traders/1.png"
+                            aria-label="View screenshot 1">
+                            <img src="assets/project_demo/prakash_traders/1.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/2.png"
+                            aria-label="View screenshot 2">
+                            <img src="assets/project_demo/prakash_traders/2.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/3.png"
+                            aria-label="View screenshot 3">
+                            <img src="assets/project_demo/prakash_traders/3.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/4.png"
+                            aria-label="View screenshot 4">
+                            <img src="assets/project_demo/prakash_traders/4.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/5.png"
+                            aria-label="View screenshot 5">
+                            <img src="assets/project_demo/prakash_traders/5.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/6.png"
+                            aria-label="View screenshot 6">
+                            <img src="assets/project_demo/prakash_traders/6.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/7.png"
+                            aria-label="View screenshot 7">
+                            <img src="assets/project_demo/prakash_traders/7.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/8.png"
+                            aria-label="View screenshot 8">
+                            <img src="assets/project_demo/prakash_traders/8.png" alt="">
+                        </button>
+                        <button class="project-thumbnail" type="button"
+                            data-image="assets/project_demo/prakash_traders/9.png"
+                            aria-label="View screenshot 9">
+                            <img src="assets/project_demo/prakash_traders/9.png" alt="">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-modal-details">
+                    <span class="project-modal-label" id="projectModalLabel">Featured Ecommerce Project</span>
+                    <h2 id="projectModalTitle">Prakash Traders</h2>
+                    <p id="projectModalDescription">
+                        A modern ecommerce experience for trusted electronics,
+                        corporate gifting, lifestyle products, and daily essentials.
+                        The platform presents products, brands, categories, cart,
+                        order tracking, and delivery services in one complete storefront.
+                    </p>
+
+                    <div class="project-modal-meta" id="projectModalMeta">
+                        <div>
+                            <span>Established</span>
+                            <strong>1984</strong>
+                        </div>
+                        <div>
+                            <span>Experience</span>
+                            <strong>40+ Years</strong>
+                        </div>
+                        <div>
+                            <span>Support</span>
+                            <strong>24/7</strong>
+                        </div>
+                    </div>
+
+                    <h3>Project Highlights</h3>
+                    <ul class="project-feature-list" id="projectFeatureList">
+                        <li>Product and category browsing</li>
+                        <li>Search and brand discovery</li>
+                        <li>Shopping cart and order management</li>
+                        <li>Shipping and checkout experience</li>
+                        <li>Corporate gifting and lifestyle collections</li>
+                        <li>Responsive business-focused design</li>
+                    </ul>
+
+                    <div class="project-modal-actions">
+                        <a id="projectLiveLink" href="https://prakashtraders.com" class="btn-primary"
+                            target="_blank" rel="noopener noreferrer">
+                            Visit Live Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <button class="project-modal-next" type="button" data-close-project>
+                            Close
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
 
     <section class="cta-section">
@@ -143,6 +267,102 @@
 >
     <i class="fa-brands fa-whatsapp"></i>
 </a>
+
+<script>
+    const projectCards = document.querySelectorAll("[data-project]");
+    const projectModal = document.getElementById("projectModal");
+    const projectGalleryMain = document.getElementById("projectGalleryMain");
+    const projectThumbnailsContainer = document.getElementById("projectGalleryThumbnails");
+    const closeProjectButtons = document.querySelectorAll("[data-close-project]");
+    let lastProjectCard = null;
+
+    const projectData = {
+        "prakash-traders": {
+            label: "Featured Ecommerce Project",
+            title: "Prakash Traders",
+            description: "A modern ecommerce experience for trusted electronics, corporate gifting, lifestyle products, and daily essentials. The platform presents products, brands, categories, cart, order tracking, and delivery services in one complete storefront.",
+            meta: [["Established", "1984"], ["Experience", "40+ Years"], ["Support", "24/7"]],
+            features: ["Product and category browsing", "Search and brand discovery", "Shopping cart and order management", "Shipping and checkout experience", "Corporate gifting and lifestyle collections", "Responsive business-focused design"],
+            link: "https://prakashtraders.com",
+            images: Array.from({ length: 9 }, (_, index) => `assets/project_demo/prakash_traders/${index + 1}.png`)
+        },
+        "sashti-hotel": {
+            label: "Hotel Billing Software",
+            title: "Sashti Hotel",
+            description: "A complete billing and order management solution for a hotel or restaurant. Browse breakfast, lunch, and dinner menus, add items to orders, adjust quantities, calculate charges, maintain order history, and print the final bill.",
+            meta: [["Menu", "All Categories"], ["Billing", "Live Total"], ["Platform", "Web App"]],
+            features: ["Breakfast, lunch, and dinner menu categories", "Search and add menu items", "Quantity and extra charge management", "Subtotal and final bill calculation", "Finalize and print billing workflow", "Current and previous order history"],
+            link: "https://sashti.onrender.com",
+            images: ["assets/project_demo/sashti/1.png", "assets/project_demo/sashti/2.png"]
+        }
+    };
+
+    function bindThumbnails() {
+        projectThumbnailsContainer.querySelectorAll(".project-thumbnail").forEach((thumbnail) => {
+            thumbnail.addEventListener("click", () => {
+                projectThumbnailsContainer.querySelectorAll(".project-thumbnail").forEach((item) => {
+                    item.classList.remove("active");
+                });
+                thumbnail.classList.add("active");
+                projectGalleryMain.src = thumbnail.dataset.image;
+                projectGalleryMain.alt = `${document.getElementById("projectModalTitle").textContent} project screenshot`;
+            });
+        });
+    }
+
+    function renderProject(projectKey) {
+        const project = projectData[projectKey];
+        document.getElementById("projectModalLabel").textContent = project.label;
+        document.getElementById("projectModalTitle").textContent = project.title;
+        document.getElementById("projectModalDescription").textContent = project.description;
+        document.getElementById("projectModalMeta").innerHTML = project.meta.map(([label, value]) =>
+            `<div><span>${label}</span><strong>${value}</strong></div>`
+        ).join("");
+        document.getElementById("projectFeatureList").innerHTML =
+            project.features.map(feature => `<li>${feature}</li>`).join("");
+        document.getElementById("projectLiveLink").href = project.link;
+
+        projectGalleryMain.src = project.images[0];
+        projectGalleryMain.alt = `${project.title} project screenshot`;
+        projectThumbnailsContainer.innerHTML = project.images.map((image, index) =>
+            `<button class="project-thumbnail${index === 0 ? " active" : ""}" type="button"
+                data-image="${image}" aria-label="View screenshot ${index + 1}">
+                <img src="${image}" alt="">
+            </button>`
+        ).join("");
+        bindThumbnails();
+    }
+
+    function openProjectModal(projectCard) {
+        lastProjectCard = projectCard;
+        renderProject(projectCard.dataset.project);
+        projectModal.classList.add("open");
+        projectModal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("project-modal-open");
+        projectModal.querySelector(".project-modal-close").focus();
+    }
+
+    function closeProjectModal() {
+        projectModal.classList.remove("open");
+        projectModal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("project-modal-open");
+        if (lastProjectCard) lastProjectCard.focus();
+    }
+
+    projectCards.forEach((card) => {
+        card.addEventListener("click", () => openProjectModal(card));
+    });
+
+    closeProjectButtons.forEach((button) => {
+        button.addEventListener("click", closeProjectModal);
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && projectModal.classList.contains("open")) {
+            closeProjectModal();
+        }
+    });
+</script>
 
 </body>
 </html>
