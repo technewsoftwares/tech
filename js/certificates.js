@@ -4,7 +4,7 @@
   const local = location.protocol === 'file:';
   const date = s => new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'});
   const days = r => (Date.parse(r.end)-Date.parse(r.start))/86400000+1;
-  const pattern = /^TNS-INT-\d{4}-[A-F0-9]{20}$/;
+  const pattern = /^TNS-INT-[A-Z0-9]+-[A-Z0-9]+$/;
   let version=0;
   function display(r){
     const info=el('info');
