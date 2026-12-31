@@ -55,9 +55,47 @@
             Gain hands-on experience, develop practical skills,
             and work on real-world projects.
         </p>
+            <a href="#certificates" class="btn-primary" style="margin-top:22px">Internship Certificates</a>
 
     </section>
 
+    <section id="certificates" aria-label="Internship certificates">
+      <div class="cert-box">
+        <h2>Verify an internship certificate</h2>
+        <form id="cert-search">
+          <label for="cert-id">Certificate ID</label>
+          <div class="cert-line"><input id="cert-id" placeholder="Enter the full ID beside the QR code" required maxlength="50" autocomplete="off"><button class="btn-primary">Verify certificate</button></div>
+        </form>
+        <p id="cert-status" role="status"></p>
+        <dl id="cert-info"></dl>
+        <details id="cert-editor" hidden>
+          <summary>Prepare a certificate on this computer</summary>
+          <p>Only include details approved for public sharing. The record becomes verifiable when you publish its file.</p>
+          <form id="cert-prepare">
+            <div class="cert-fields">
+              <label>Intern’s full name<input name="student" required maxlength="100" pattern=".*\S.*"></label>
+              <label>College (optional)<input name="college" maxlength="140"></label>
+              <label>Internship domain or role<input name="domain" required maxlength="100" pattern=".*\S.*"></label>
+              <label>Start date<input name="start" type="date" required></label>
+              <label>End date<input name="end" type="date" required></label>
+              <label>Issue date<input name="issued" type="date" required></label>
+              <label>Work completed (optional)<textarea name="work" maxlength="350"></textarea></label>
+            </div>
+            <button class="btn-primary">Generate ID and QR code</button>
+          </form>
+          <p id="cert-error" role="alert"></p>
+          <div id="cert-files" hidden>
+            <p id="cert-note"></p>
+            <canvas id="cert-qr" aria-label="Certificate QR preview"></canvas>
+            <div class="cert-line"><a class="btn-primary" id="cert-json">Download record</a><a class="btn-primary" id="cert-png">Download QR (PNG)</a></div>
+            <p>Save the record in the certificates folder without renaming it. Publish it before distributing the QR code.</p>
+          </div>
+        </details>
+        <noscript>Enable JavaScript to verify certificates.</noscript>
+      </div>
+    </section>
+    <script src="js/qrcode.js" defer></script>
+    <script src="js/certificates.js" defer></script>
     <section class="section internship-live-section">
         <div class="internship-feature-layout">
             <div class="internship-poster-wrap">
