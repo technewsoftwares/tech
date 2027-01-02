@@ -362,11 +362,8 @@
 /* IMAGE HOVER ZOOM */
 
 .hero-card:hover .hero-card-logo {
-    transform: scale(1.08);
-
-    filter:
-        saturate(1.15)
-        contrast(1.04);
+    transform: none;
+    filter: saturate(1.15) contrast(1.04);
 }
 
 
